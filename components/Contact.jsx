@@ -8,16 +8,26 @@ export default function Contact() {
 
     const onSubmit = async (event) => {
         event.preventDefault();
-        const formData = new FormData(event.target);
+        const form = event.target;
+        const formData = new FormData(form);
         formData.append("access_key", "c0a89a73-fed5-4bdd-a76d-0cb407c446e4");
 
-        const response = await fetch("https://api.web3forms.com/submit", {
-            method: "POST",
-            body: formData
-        });
+        try {
+            const response = await fetch("https://api.web3forms.com/submit", {
+                method: "POST",
+                body: formData
+            });
 
-        const data = await response.json();
-        setResult(data.success ? "Form Submitted Successfully!" : "Error");
+            const data = await response.json();
+            setResult(data.success ? "Form Submitted Successfully!" : "Error");
+
+            // Clear inputs on successful submit
+            if (data.success) {
+                form.reset();
+            }
+        } catch (err) {
+            setResult("Error");
+        }
     };
 
     return (
