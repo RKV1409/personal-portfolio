@@ -136,10 +136,10 @@ export const workData2 = [
 
 
 export const serviceData = [
-    { icon: assets.web_icon, title: 'Full Stack', description: 'Full-stack development builds both frontend and backend for complete web applications.', link: "/ritik-resume.pdf" },
-    { icon: assets.web_icon, title: 'Web application', description: 'Web app development creates software that runs in browsers and works across devices.', link: "/ritik-resume.pdf" },
-    { icon: assets.ui_icon, title: 'UI/UX design', description: 'UI/UX Design intuitive digital experiences that maximize user satisfaction.', link: "/ritik-resume.pdf" },
-    { icon: assets.graphics_icon, title: 'Testing', description: 'Testing creative design solutions to ensure clear, effective visual communication.', link: "/ritik-resume.pdf" },
+    { icon: assets.web_icon, title: 'Full Stack', description: 'Full-stack development builds both frontend and backend for complete web applications.', link: "/Ritik Kumar Verma Resume.pdf" },
+    { icon: assets.web_icon, title: 'Web application', description: 'Web app development creates software that runs in browsers and works across devices.', link: "/Ritik Kumar Verma Resume.pdf" },
+    { icon: assets.ui_icon, title: 'UI/UX design', description: 'UI/UX Design intuitive digital experiences that maximize user satisfaction.', link: "/Ritik Kumar Verma Resume.pdf" },
+    { icon: assets.graphics_icon, title: 'Testing', description: 'Testing creative design solutions to ensure clear, effective visual communication.', link: "/Ritik Kumar Verma Resume.pdf" },
 ]
 
 export const infoList = [
